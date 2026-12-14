@@ -1,0 +1,236 @@
+/* ==========================================================
+   DIABETES INSIGHT — Healthcare Analytics Theme
+   Palet: deep navy, teal, soft coral, cool neutral
+   ========================================================== */
+:root {
+  --navy: #142B3B;
+  --navy-2: #1D4052;
+  --teal: #1E9B8A;
+  --teal-soft: #E7F5F2;
+  --coral: #E87970;
+  --ink: #263746;
+  --muted: #748391;
+  --canvas: #F4F7F9;
+  --line: #E3EAF0;
+  --white: #FFFFFF;
+}
+
+/* App canvas */
+.stApp {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+.block-container {
+  max-width: 1450px;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, #142B3B 0%, #1B3B4C 100%);
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+[data-testid="stSidebar"] * {
+  color: #F3F8FA !important;
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+  padding: 9px 12px;
+  border-radius: 10px;
+  margin: 2px 0;
+  transition: .2s ease;
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+  background: rgba(255,255,255,.10);
+}
+[data-testid="stSidebar"] hr {
+  border-color: rgba(255,255,255,.18);
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 42px 46px;
+  border-radius: 24px;
+  color: white;
+  background: linear-gradient(115deg, #142B3B 0%, #1B5965 58%, #1E9B8A 100%);
+  box-shadow: 0 16px 40px rgba(20,43,59,.16);
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  right: -75px;
+  top: -120px;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(255,255,255,.035),
+              0 0 0 75px rgba(255,255,255,.025);
+}
+.hero-kicker {
+  font-size: .75rem;
+  letter-spacing: .16em;
+  font-weight: 800;
+  color: #A8E5D9;
+  margin-bottom: 15px;
+}
+.hero h1 {
+  color: white;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.08;
+  margin: 0 0 14px 0;
+}
+.hero p {
+  color: rgba(255,255,255,.86);
+  font-size: 1.05rem;
+  max-width: 720px;
+  margin-bottom: 20px;
+}
+.hero-tag {
+  display: inline-block;
+  padding: 7px 13px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  color: #E8FFFA;
+  background: rgba(255,255,255,.10);
+  font-size: .78rem;
+  font-weight: 650;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: var(--navy);
+  letter-spacing: -.025em;
+}
+h1 { font-weight: 800; }
+h2 { font-weight: 750; margin-top: 1.1rem; }
+h3 { font-weight: 700; }
+
+/* Metric cards */
+[data-testid="stMetric"] {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  padding: 18px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(25,54,70,.045);
+}
+[data-testid="stMetricLabel"] {
+  color: var(--muted);
+  font-weight: 650;
+}
+[data-testid="stMetricValue"] {
+  color: var(--navy);
+  font-weight: 800;
+}
+
+/* Cards / tabs / expanders */
+[data-testid="stVerticalBlockBorderWrapper"] {
+  border-radius: 15px;
+}
+.stTabs [data-baseweb="tab-list"] {
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.stTabs [data-baseweb="tab"] {
+  background: #EAF0F3;
+  border-radius: 10px 10px 0 0;
+  padding: 10px 16px;
+  color: var(--navy);
+}
+.stTabs [aria-selected="true"] {
+  background: var(--teal-soft) !important;
+  color: #126D62 !important;
+}
+details[data-testid="stExpander"] {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.stTextInput input, .stNumberInput input, .stSelectbox div[data-baseweb="select"],
+.stFileUploader section {
+  border-radius: 10px !important;
+}
+.stSelectbox label, .stNumberInput label, .stTextInput label {
+  color: var(--navy);
+  font-weight: 650;
+}
+
+/* Buttons */
+.stButton > button, .stDownloadButton > button,
+button[kind="primary"] {
+  border: 0;
+  border-radius: 11px;
+  padding: .62rem 1.2rem;
+  font-weight: 750;
+  color: white;
+  background: linear-gradient(110deg, var(--teal), #167D79);
+  box-shadow: 0 6px 15px rgba(30,155,138,.18);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.stButton > button:hover, .stDownloadButton > button:hover {
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 9px 20px rgba(30,155,138,.25);
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+  border-radius: 12px;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Progress / separator */
+hr {
+  border-color: var(--line);
+}
+.step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  margin-bottom: 9px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+.step b {
+  display: grid;
+  place-items: center;
+  min-width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  color: #11796E;
+  background: var(--teal-soft);
+  font-size: .8rem;
+}
+.step strong {
+  display: block;
+  color: var(--navy);
+}
+.step small {
+  display: block;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Footer and mobile */
+footer { visibility: hidden; }
+@media (max-width: 768px) {
+  .block-container { padding: 1rem 1rem 2rem; }
+  .hero { padding: 30px 24px; border-radius: 18px; }
+  .hero:after { opacity: .35; }
+}
